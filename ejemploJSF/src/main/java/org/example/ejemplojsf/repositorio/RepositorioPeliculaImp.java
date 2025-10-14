@@ -13,7 +13,7 @@ public class RepositorioPeliculaImp implements RepositorioPelicula {
     protected EntityManager em;
 
     public RepositorioPeliculaImp() {
-        EntityManagerFactory emf = Persistence.createEntityManagerFactory("basePeliculas");
+        EntityManagerFactory emf = Persistence.createEntityManagerFactory("cinema");
         em = emf.createEntityManager();
     }
 
