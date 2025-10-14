@@ -4,13 +4,13 @@ import jakarta.persistence.*;
 
 @Entity
 @Table(name="peliculas")
+@NamedQuery(name = "selectPeliculaTitulo", query = "SELECT p FROM Pelicula p WHERE p.titulo=:titulo")
 public class Pelicula
 {
     @Id
-    @Column(name="id_pelicula")
+    @Column(name="idPe")
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
-
     private String titulo;
 
     @Column(name="genero")

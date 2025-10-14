@@ -7,7 +7,10 @@ import java.util.List;
 public interface RepositorioPelicula {
     List<Pelicula> getPeliculas();
     Pelicula addPelicula(Pelicula p);
-    void deletePelicula(Pelicula p);
-    Pelicula editPelicula(Pelicula p);
-    Pelicula findPelicula(int id);
+    boolean deletePelicula(Pelicula p);
+    void updatePelicula(Pelicula p);
+    Pelicula searchPelicula(Pelicula p);
+    Pelicula searchPeliculaTitulo(String titulo);
+    List<Pelicula> searchPeliculasDuracionCriteria(float duracion);
+    List<Pelicula> searchGenerDuration(String genero, float duracion);
 }
